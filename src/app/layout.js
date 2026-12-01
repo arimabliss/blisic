@@ -9,6 +9,7 @@ import { Toaster } from "react-hot-toast";
 import AuthProvider from "./AuthProvider";
 import { Poppins } from "next/font/google";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 
 const poppins = Poppins({
   weight: "500",
@@ -58,6 +59,7 @@ export default function RootLayout({ children }) {
             </div>
           </AuthProvider>
         </Providers>
+        <Analytics />
       </body>
     </html>
   );
